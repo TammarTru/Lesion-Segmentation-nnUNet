@@ -31,4 +31,4 @@ Please see the script for:
 📖 **Citation**
 If you use this resource in your research, please cite:
 
-Truzman, T., Halai, A., & Lambon Ralph, M. A. (in prep). Lesion segmentation of acute and chronic stroke using nnU-Net.
+Tammar Truzman, Matthew A Lambon Ralph, Ajay D Halai, Automated lesion segmentation of stroke MRI using nnU-Net: a comprehensive exploration of acute and chronic lesions, Brain Communications, 2026;, fcag457, https://doi.org/10.1093/braincomms/fcag457
